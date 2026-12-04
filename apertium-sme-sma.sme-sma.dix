@@ -248,9 +248,11 @@
       <e><p><l>duhát<s n="num"/></l><r>tovsene<s n="num"/></r></p></e>
       <e><p><l>miljovdna<s n="num"/></l><r>millijovne<s n="num"/></r></p></e>
       <e><p><l>čuođilogi<s n="num"/></l><r>tjuetieluhkie<s n="num"/></r></p></e>
+      <e><p><l>čuođi<s n="num"/></l><r>stoerreluhkie<s n="num"/></r></p></e> <!-- 200  -->
       <e><p><l>čuođi<s n="num"/></l><r>tjuetie<s n="num"/></r></p></e> <!-- 200  -->
       <e><p><l>logi<s n="num"/></l><r>luhkie<s n="num"/></r></p></e> <!-- 20  -->
       <e><p><l>čuođi</l><r>tjuetie</r></p><par n="0_guokte-ovccilogi"/></e> <!-- 209  -->
+      <e><p><l>čuođi</l><r>stoerreluhkie</r></p><par n="0_guokte-ovccilogi"/></e> <!-- 209  -->
       <e><p><l>logi</l><r>luhkie</r></p><par n="okta_ovcci"/></e> <!-- 29  -->
       <e><p><l>lot</l><r>luhkie</r></p></e>  <!-- 20 attr  -->
     </pardef>
@@ -586,6 +588,9 @@
     <e><p><l>mii<s n="prn"/><s n="rel"/></l><r>mij<s n="prn"/><s n="rel"/></r></p></e>
     <e><p><l>mii<s n="prn"/><s n="rel"/><s n="sg"/><s n="acc"/><s n="known"/></l><r>mij<s n="prn"/><s n="rel"/><s n="sg"/><s n="acc"/></r></p></e>
     <e r="LR"><p><l>moanat<s n="prn"/><s n="ind"/></l><r>gellie<s n="prn"/><s n="ind"/></r></p></e>
+    <e><p><l>reseptiiva<s n="adj"/></l><r>reseptijve<s n="adj"/></r></p></e>
+    <e><p><l>frekveanta<s n="adj"/></l><r>frekvente<s n="adj"/></r></p></e>
+    <e><p><l>veahkkái<s n="adj"/></l><r>veahkadihks<s n="adj"/></r></p></e>
     <e><p><l>molssaevttolaš<s n="adj"/></l><r>alternatijve<s n="adj"/></r></p></e>
     <e><p><l>muhtin<s n="prn"/><s n="ind"/></l><r>muvhte<s n="prn"/><s n="ind"/></r></p></e>
     <e><p><l>muhtinlágan<s n="adj"/></l><r>naan<s n="prn"/><s n="ind"/></r></p></e>
@@ -652,6 +657,7 @@
     <e><p><l>čiežanuppelohkái<s n="num"/></l><r>luhkietjïjhtje<s n="num"/></r></p></e>
     <e><p><l>ovccinuppelohkái<s n="num"/></l><r>luhkieuktsie<s n="num"/></r></p></e>
     <e><p><l>čuođi</l><r>tjuetie</r></p><par n="0_guokte-ovccilogi"/></e>
+    <e><p><l>čuođi</l><r>stoerreluhkie</r></p><par n="0_guokte-ovccilogi"/></e>
     <e><p><l>čuođilogi<s n="num"/></l><r>tjuetieluhkie<s n="num"/></r></p></e>
     <e><p><l>máŋga<s n="prn"/></l><r>gellie<s n="prn"/></r></p></e>
     <e><p><l>golbma-njeallje<s n="num"/></l><r>golme-njieljie<s n="num"/></r></p></e>
@@ -891,6 +897,7 @@
     <e><p><l>biro<s n="n"/></l><r>doenehaevtie<s n="n"/></r></p></e>
     <e><p><l>plussa<s n="n"/></l><r>plusse<s n="n"/></r></p></e>
     <e><p><l>bárggaldat<s n="n"/></l><r>baarkaldahke<s n="n"/></r></p></e>
+    <e><p><l>fierpmádat<s n="n"/></l><r>viermiedahke<s n="n"/></r></p></e>
     <e><p><l>ovttadássásašvuođaoaivadeaddji<s n="n"/><s n="nomag"/></l><r>mïrrestallemekonsulente<s n="n"/></r></p></e>
     <e><p><l>almmuheaddji<s n="n"/><s n="nomag"/></l><r>bertije<s n="n"/></r></p></e>
     <e><p><l>miellačájeheaddji<s n="n"/><s n="nomag"/></l><r>demonstraante<s n="n"/></r></p></e>
@@ -926,6 +933,7 @@
     <e><p><l>hupmangiella<s n="n"/></l><r>soptsestimmiegïele<s n="n"/></r></p></e>
     <e r="LR"><p><l>amasgiella<s n="n"/></l><r>ammesgïele<s n="n"/></r></p></e>
     <e><p><l>miššoneara<s n="n"/></l><r>misjovnæære<s n="n"/></r></p></e>
+    <e r="RL"><p><l>miššoneara<s n="n"/></l><r>misjoneere<s n="n"/></r></p></e>
 
     <e><p><l>gaskan<s n="adv"/><s n="px2pl"/></l><r>gaskemsh<s n="post"/></r></p></e>
     <e><p><l>gaskan<s n="adv"/><s n="px1pl"/></l><r>gaskemsh<s n="post"/></r></p></e>
@@ -1163,7 +1171,9 @@
     <e><p><l>moralista<s n="n"/></l><r>moraliste<s n="n"/></r></p></e>
     <e><p><l>dialoga<s n="n"/></l><r>dialååge<s n="n"/></r></p></e>
     <e><p><l>gulaskuddan<s n="n"/></l><r>govlehtimmie<s n="n"/></r></p></e>
+    <e><p><l>repetišuvdna<s n="n"/></l><r>repetisjovne<s n="n"/></r></p></e>
 
+    <e><p><l>semantiseret<s n="vblex"/><s n="tv"/></l><r>semantiseeredh<s n="vblex"/><s n="tv"/></r></p></e>
     <e><p><l>goardit<s n="vblex"/><s n="tv"/></l><r>gåertedh<s n="vblex"/><s n="tv"/></r></p></e>
     <e r="LR"><p><l>skeaikit<s n="vblex"/><s n="iv"/></l><r>föörhkedidh<s n="vblex"/><s n="iv"/></r></p></e>
 
@@ -1301,6 +1311,7 @@
     <e r="RL"><p><l>fáddá<s n="n"/></l><r>aamhtes<s n="adj"/></r></p></e>
     <e r="RL"><p><l>njiŋŋelas<s n="n"/><s n="sg"/><s n="nom"/></l><r>minngeles<s n="adj"/><s n="attr"/></r></p></e>
     <e><p><l>njiŋŋelas<s n="n"/></l><r>minngeles<s n="adj"/></r></p></e>
+    <e><p><l>risttalaš<s n="adj"/><s n="attr"/></l><r>kristeles<s n="adj"/><s n="attr"/></r></p></e>
     <e r="LR"><p><l>áviisa<s n="n"/></l><r>plaerie<s n="n"/></r></p></e>
     <e><p><l>aviisa<s n="n"/></l><r>plaerie<s n="n"/></r></p></e>
     <e><p><l>aviisačálus<s n="n"/></l><r>plaerietjaeleme<s n="n"/></r></p></e>
@@ -1457,7 +1468,8 @@
     <e><p><l>bihttá<s n="n"/></l><r>leaksoe<s n="n"/></r></p></e>
     <e><p><l>anárašgiella<s n="n"/></l><r>enaresaemiengïele<s n="n"/></r></p></e>
     <e><p><l>anárašgiel<s n="adj"/></l><r>enaresaemiengïele<s n="n"/></r></p><par n="adj__gen"/></e>
-    <e r="LR"><p><l>anársámegiella<s n="n"/></l><r>enaresaemiengïele<s n="n"/></r></p></e>
+    <e r="RL"><p><l>anársámegiella<s n="n"/></l><r>enaresaemiengïele<s n="n"/></r></p></e>
+    <e><p><l>anársámegiella<s n="n"/></l><r>aaneresaemiengïele<s n="n"/></r></p></e>
     <e><p><l>geometriija<s n="n"/></l><r>geometrije<s n="n"/></r></p></e>
     <e><p><l>bihtánsámegiella<s n="n"/></l><r>pijtesaemiengïele<s n="n"/></r></p></e>
     <e><p><l>bihtánsápmelaš<s n="n"/></l><r>pijtesaemie<s n="n"/></r></p></e>
@@ -2055,6 +2067,7 @@
     <e><p><l>eaiggát<s n="n"/></l><r>aajhtere<s n="n"/></r></p></e>
     <e><p><l>eaiggátvuohta<s n="n"/></l><r>aajhterevoete<s n="n"/></r></p></e>
     <e><p><l>eaktu<s n="n"/></l><r>moenemetsiehkie<s n="n"/></r></p></e>
+    <e><p><l>eaktu<s n="n"/></l><r>eaktoe<s n="n"/></r></p></e>
     <e><p><l>ealga<s n="n"/></l><r>sarve<s n="n"/></r></p></e>
     <e r="RL"><p><l>ealga<s n="n"/></l><r>stööhtje<s n="n"/></r></p></e>
     <e r="RL"><p><l>ealga<s n="n"/></l><r>ïelje<s n="n"/></r></p></e>
@@ -2147,6 +2160,7 @@
     <e r="RL"><p><l>erohus<s n="n"/></l><r>joekehtasse<s n="n"/></r></p></e>
     <e r="RL"><p><l>erohus<s n="n"/></l><r>joekehtsvoete<s n="n"/></r></p></e>
     <e><p><l>eske<s n="adv"/></l><r>ieskien<s n="adv"/></r></p></e>
+    <e><p><l>govdodat<s n="n"/></l><r>gamtoe<s n="n"/></r></p></e>
     <e><p><l>essiiva<s n="n"/></l><r>essijve<s n="n"/></r></p></e>
     <e><p><l>etihkka<s n="n"/></l><r>etihke<s n="n"/></r></p></e>
     <e><p><l>etnalaš<s n="adj"/></l><r>etnihke<s n="n"/></r></p><par n="adj__gen"/></e>
@@ -2206,6 +2220,7 @@
     <e><p><l>framhaldskuvla<s n="n"/></l><r>framhaldskuvle<s n="n"/></r></p></e>
     <e><p><l>frekventatiiva<s n="n"/></l><r>frekventatijve<s n="n"/></r></p></e>
     <e><p><l>friddjaminuhtta<s n="n"/></l><r>lïegkese<s n="n"/></r></p></e>
+    <e><p><l>leksikografiija<s n="n"/></l><r>leksikograafije<s n="n"/></r></p></e>
     <e><p><l>friddjaskuvla<s n="n"/></l><r>frijjeskuvle<s n="n"/></r></p></e>
     <e><p><l>friddjaáigi<s n="n"/></l><r>eejehtimmie<s n="n"/></r></p></e>
     <e><p><l>friijavuohta<s n="n"/></l><r>frïjjevoete<s n="n"/></r></p></e>
@@ -3454,6 +3469,7 @@
     <e><p><l>mikrofovdna<s n="n"/></l><r>mikrofovne<s n="n"/></r></p></e>
     <e><p><l>mikrokonteaksta<s n="n"/></l><r>mikrokontekste<s n="n"/></r></p></e>
     <e><p><l>minerála<s n="n"/></l><r>mineraale<s n="n"/></r></p></e>
+    <e><p><l>doaba<s n="n"/></l><r>boejhkehts<s n="n"/></r></p></e>
     <e><p><l>minerálabagadus<s n="n"/></l><r>mineralboejhkehts<s n="n"/></r></p></e>
     <e><p><l>minerálaealáhus<s n="n"/></l><r>mineraljieleme<s n="n"/></r></p></e>
     <e><p><l>minerálaláhka<s n="n"/></l><r>mineraalelaake<s n="n"/></r></p></e>
@@ -3467,6 +3483,7 @@
     <e><p><l>mirko<s n="n"/><s n="sem_substnc"/><s n="pl"/></l><r>daalhkesh<s n="n"/><s n="pl"/></r></p></e>
     <e><p><l>mirko<s n="n"/><s n="sem_substnc"/><s n="sg"/></l><r>daalhkesh<s n="n"/><s n="pl"/></r></p></e>
     <e><p><l>miššovdna<s n="n"/></l><r>misjovne<s n="n"/></r></p></e>
+    <e><p><l>miššovdna<s n="n"/></l><r>missjovne<s n="n"/></r></p></e>
     <e r="LR"><p><l>moaitta<s n="n"/></l><r>laejhteme<s n="n"/></r></p></e>
     <e><p><l>moalki<s n="n"/></l><r>gåevie<s n="n"/></r></p></e>
     <e><p><l>moalla<s n="n"/></l><r>daarhve<s n="n"/></r></p></e>
@@ -3592,6 +3609,7 @@
     <e><p><l>njuoratmánná<s n="n"/></l><r>slïedte<s n="n"/></r></p></e>
     <e><p><l>mánnáfuolaheapmi<s n="n"/></l><r>maanasåjhtoe<s n="n"/></r></p></e>
     <e><p><l>mánnávuohta<s n="n"/></l><r>maanabaelie<s n="n"/></r></p></e>
+    <e r="LR"><p><l>mánnávuohta<s n="n"/></l><r>maanajbaelie<s n="n"/></r></p></e>
     <e><p><l>mánoheahpi<s n="n"/></l><r>askedibie<s n="n"/></r></p></e>
     <e><p><l>mánoheahpi<s n="n"/></l><r>askediepie<s n="n"/></r></p></e>
     <e><p><l>atomafápmu<s n="n"/></l><r>atomefaamoe<s n="n"/></r></p></e>
@@ -4563,6 +4581,7 @@
     <e><p><l>suhttu<s n="n"/></l><r>måerie<s n="n"/></r></p></e>
     <e><p><l>suodji<s n="n"/></l><r>vaarjelimmie<s n="n"/></r></p></e>
     <e><p><l>suodjalus<s n="n"/></l><r>vaarjelimmie<s n="n"/></r></p></e>
+    <e r="RL"><p><l>suohkan<s n="n"/></l><r>såakne<s n="n"/></r></p></e>
     <e><p><l>suohkan<s n="n"/></l><r>tjïelte<s n="n"/></r></p></e>
     <e><p><l>suohkanstivra<s n="n"/></l><r>tjïelteståvroe<s n="n"/></r></p></e>
     <e><p><l>suohkkobuvssat<s n="n"/><s n="sem_clth"/><s n="pl"/></l><r>guapamåvhka<s n="n"/><s n="sg"/></r></p></e>
@@ -4757,6 +4776,7 @@
     <e><p><l>tv-kanála<s n="n"/></l><r>tv-kanaale<s n="n"/></r></p></e>
     <e><p><l>tv-prográmma<s n="n"/></l><r>tv-programme<s n="n"/></r></p></e>
     <e><p><l>távval<s n="n"/></l><r>taavla<s n="n"/></r></p></e>
+    <e><p><l>ubmisámegiella<s n="n"/></l><r>ubmejesaemiengïele<s n="n"/></r></p></e>
     <e><p><l>ubmisámegiella<s n="n"/></l><r>umesaemiengïele<s n="n"/></r></p></e>
     <e><p><l>ubmisápmelaš<s n="n"/></l><r>umesaemie<s n="n"/></r></p></e>
     <e><p><l>ubmisápmi<s n="n"/></l><r>umesaemie<s n="n"/></r></p></e>
@@ -4825,6 +4845,8 @@
     <e><p><l>veahkkegaskaoapmi<s n="n"/></l><r>viehkievierhtie<s n="n"/></r></p></e>
     <e><p><l>veahkkeneavvu<s n="n"/></l><r>viehkievierhtie<s n="n"/></r></p></e>
     <e><p><l>veahkki<s n="n"/></l><r>viehkie<s n="n"/></r></p></e>
+    <e r="RL"><p><l>veahkki<s n="n"/></l><r>måane<s n="n"/></r></p></e>
+    <e><p><l>ođasteapmi<s n="n"/></l><r>orrestehteme<s n="n"/></r></p></e>
     <e><p><l>sektor<s n="n"/></l><r>sektore<s n="n"/></r></p></e>
     <e><p><l>veaigi<s n="n"/></l><r>luejie<s n="n"/></r></p></e>
     <e><p><l>veaiki<s n="n"/></l><r>kåahpere<s n="n"/></r></p></e>
@@ -5101,6 +5123,8 @@
     <e><p><l>várohus<s n="n"/></l><r>sovme<s n="n"/></r></p></e>
     <e><p><l>várra<s n="n"/></l><r>vaahra<s n="n"/></r></p></e>
     <e><p><l>várregilga<s n="n"/></l><r>tjahkebaahkoe<s n="n"/></r></p></e>
+    <e><p><l>ekvivaleanta<s n="n"/></l><r>ekvivalente<s n="n"/></r></p></e>
+    <e><p><l>váiggas<s n="n"/></l><r>sjuejie<s n="n"/></r></p></e>
     <e><p><l>várrehus<s n="n"/></l><r>vaaroehtimmie<s n="n"/></r></p></e>
     <e><p><l>várrehus<s n="n"/></l><r>væhta<s n="n"/></r></p></e>
     <e><p><l>várrelahttu<s n="n"/></l><r>sæjjasadtje<s n="n"/></r></p></e>
@@ -5624,9 +5648,9 @@
     <e><p><l>eahpesihkarvuohta<s n="n"/></l><r>jueriedidh<s n="vblex"/><s n="der_nomact"/><s n="n"/></r></p></e>
     <e><p><l>eambbo<s n="adv"/></l><r>vielie<s n="adv"/></r></p></e>
     <e><p><l>eambbogat<s n="prn"/><s n="ind"/></l><r>jïjnje<s n="adj"/><s n="der_comp"/><s n="adj"/></r></p></e>
-    <e><p><l>eanaš<s n="prn"/><s n="ind"/><s n="sg"/><s n="nom"/></l><r>jeenje<s n="adj"/><s n="der_superl"/><s n="adj"/><s n="attr"/></r></p></e>
-    <e><p><l>eanaš<s n="prn"/><s n="ind"/><s n="sg"/><s n="nom"/></l><r>jeenje<s n="adj"/><s n="der_superl"/><s n="adj"/><s n="attr"/></r></p></e>
-    <e><p><l>eanaš<s n="adj"/></l><r>jeenje<s n="adj"/></r></p></e>
+    <e><p><l>eanet<s n="adj"/></l><r>jeenje<s n="adj"/><s n="der_comp"/><s n="adj"/></r></p></e>
+     <e><p><l>eanet<s n="adj"/><s n="der_superl"/><s n="adj"/></l><r>jeenje<s n="adj"/><s n="der_superl"/><s n="adj"/></r></p></e>
+   <e><p><l>eanaš<s n="adj"/></l><r>jeenje<s n="adj"/></r></p></e>
     <e><p><l>eanáš<s n="adj"/></l><r>jeenje<s n="adj"/></r></p></e>
     <e><p><l>eanet<s n="adj"/><s n="sg"/><s n="nom"/></l><r>jeenje<s n="adj"/><s n="der_comp"/><s n="adj"/><s n="attr"/></r></p></e>
     <e><p><l>eanet<s n="adj"/><s n="attr"/></l><r>jeenje<s n="adj"/><s n="der_comp"/><s n="adj"/><s n="sg"/><s n="nom"/></r></p></e>
@@ -6031,6 +6055,7 @@
     <e><p><l>rumššas<s n="adj"/></l><r>rånhtjoeh<s n="adj"/></r></p></e>
     <e><p><l>rusá<s n="adj"/></l><r>råvsa<s n="adj"/></r></p></e>
     <e><p><l>rosá<s n="adj"/></l><r>råvsa<s n="adj"/></r></p></e>
+    <e><p><l>dánska<s n="adj"/></l><r>daanske<s n="adj"/></r></p></e>
     <e><p><l>ruoksat<s n="adj"/></l><r>rööpses<s n="adj"/></r></p></e>
     <e><p><l>oránša<s n="adj"/></l><r>rööpsesviskes<s n="adj"/></r></p></e>
     <e><p><l>maŋŋit<s n="adv"/></l><r>seenhte<s n="adv"/></r></p></e>
@@ -6409,6 +6434,7 @@
     <e><p><l>datte<s n="adv"/><s n="foc_pos-ge"/></l><r>lïjhke<s n="adv"/></r></p></e>
     <e><p><l>dattetge<s n="adv"/></l><r>darhkan<s n="pcle"/></r></p></e>
     <e r="RL"><p><l>dattetge<s n="adv"/></l><r>van<s n="pcle"/></r></p></e>
+    <e><p><l>davvin<s n="adv"/></l><r>noerhte<s n="n"/><s n="sem_route"/><s n="sg"/><s n="ela"/></r></p></e>
     <e><p><l>davvin<s n="adv"/></l><r>noerhtene<s n="adv"/></r></p></e>
     <e><p><l>davviriikkalaččat<s n="adv"/></l><r>noerhtelaanti<b/>daltesisnie<s n="adv"/></r></p></e>
     <e><p><l>davábealde<s n="adv"/></l><r>noerhtelen<s n="adv"/></r></p></e>
@@ -6624,6 +6650,7 @@
     <e r="RL"><p><l>muhtumin<s n="adv"/></l><r>muvhtine<s n="adv"/></r></p></e>
     <e><p><l>muđui<s n="adv"/></l><r>voen<s n="pcle"/></r></p></e>
     <e><p><l>muđuid<s n="adv"/></l><r>voen<s n="pcle"/></r></p></e>
+    <e r="RL"><p><l>máddin<s n="adv"/></l><r>åarjede<s n="adv"/></r></p></e>
     <e><p><l>máddin<s n="adv"/></l><r>åarjene<s n="adv"/></r></p></e>
     <e><p><l>máŋgii<s n="adv"/></l><r>måedtien<b/>aejkien<s n="adv"/></r></p></e>
     <e><p><l>naba<s n="adv"/></l><r>nååts<s n="adv"/></r></p></e>
@@ -6839,6 +6866,7 @@
     <e><p><l>mávssahit<s n="vblex"/><s n="tv"/></l><r>haadtoehtidh<s n="vblex"/><s n="tv"/></r></p></e>
     <e><p><l>cielahit<s n="vblex"/><s n="tv"/></l><r>haadtoehtidh<s n="vblex"/><s n="tv"/></r></p></e>
     <e r="RL"><p><l>cielahit<s n="vblex"/><s n="tv"/></l><r>laavsedh<s n="vblex"/><s n="tv"/></r></p></e>
+    <e r="RL"><p><l>almmuhit<s n="vblex"/><s n="tv"/></l><r>bæjkoehtidh<s n="vblex"/><s n="tv"/></r></p></e>
     <e><p><l>almmuhit<s n="vblex"/><s n="tv"/></l><r>bæjjoehtidh<s n="vblex"/><s n="tv"/></r></p></e>
     <e><p><l>almmuhit<s n="vblex"/><s n="tv"/></l><r>beagkoehtidh<s n="vblex"/><s n="tv"/></r></p></e>
     <e r="RL"><p><l>almmuhit<s n="vblex"/><s n="tv"/></l><r>dååjrehtidh<s n="vblex"/><s n="tv"/></r></p></e>
@@ -7384,7 +7412,8 @@
     <e><p><l>geavvat<s n="vblex"/><s n="iv"/></l><r>slebpiehtidh<s n="vblex"/><s n="iv"/></r></p></e>
     <e r="RL"><p><l>geavvat<s n="vblex"/><s n="iv"/></l><r>vaasedh<s n="vblex"/><s n="iv"/></r></p></e>
     <e><p><l>geavvat<s n="vblex"/><s n="iv"/></l><r>vaesedh<s n="vblex"/><s n="iv"/></r></p></e>
-    <e><p><l>geažuhit<s n="vblex"/><s n="tv"/></l><r>daejriehtidh<s n="vblex"/><s n="tv"/></r></p></e>
+    <e r="LR"><p><l>geažuhit<s n="vblex"/><s n="tv"/></l><r>daejriehtidh<s n="vblex"/><s n="tv"/></r></p></e>
+    <e><p><l>mearkkašit<s n="vblex"/><s n="tv"/></l><r>daejriehtidh<s n="vblex"/><s n="tv"/></r></p></e>
     <e><p><l>geiget<s n="vblex"/><s n="tv"/></l><r>geelkedh<s n="vblex"/><s n="tv"/></r></p></e>
     <e r="RL"><p><l>geiget<s n="vblex"/><s n="tv"/></l><r>deelledh<s n="vblex"/><s n="tv"/></r></p></e>
     <e><p><l>generaliseret<s n="vblex"/><s n="tv"/></l><r>generaliseeredh<s n="vblex"/><s n="tv"/></r></p></e>
@@ -9006,7 +9035,6 @@
     <e><p><l>oahpahusdirektoráhtta<s n="n"/></l><r>ööhpehtimmiedirektoraate<s n="n"/></r></p></e>
     <e><p><l>oahpahusdirektoráhta<s n="n"/></l><r>ööhpehtimmiedirektoraate<s n="n"/></r></p></e>
     <e><p><l>ollu<s n="adj"/></l><r>jïjnje<s n="adj"/></r></p></e>
-    <e r="RL"><p><l>ollu<s n="adj"/></l><r>jeenje<s n="adj"/></r></p></e>
     <e r="LR"><p><l>olu<s n="adj"/></l><r>jïjnje<s n="adj"/></r></p></e>
     <e><p><l>ollu<s n="adj"/><s n="sg"/><s n="nom"/></l><r>jïjnje<s n="adj"/><s n="sg"/><s n="acc"/></r></p></e>
     <e r="LR"><p><l>olu<s n="adj"/><s n="sg"/><s n="nom"/></l><r>jïjnje<s n="adj"/><s n="sg"/><s n="acc"/></r></p></e>
@@ -22588,6 +22616,7 @@
     <e><p><l>Hafsø<s n="np"/></l><r>Hafsø<s n="np"/></r></p></e>
     <e><p><l>Hag<s n="np"/></l><r>Hag<s n="np"/></r></p></e>
     <e><p><l>Haga<s n="np"/></l><r>Haga<s n="np"/></r></p></e>
+    <e><p><l>Hagland<s n="np"/></l><r>Hagland<s n="np"/></r></p></e>
     <e><p><l>Hagabru<s n="np"/></l><r>Hagabru<s n="np"/></r></p></e>
     <e><p><l>Hagafoss<s n="np"/></l><r>Hagafoss<s n="np"/></r></p></e>
     <e><p><l>Hagalid<s n="np"/></l><r>Hagalid<s n="np"/></r></p></e>
@@ -35696,6 +35725,7 @@
     <e><p><l>Nataša<s n="np"/></l><r>Nataša<s n="np"/></r></p></e>
     <e><p><l>Nathalia<s n="np"/></l><r>Nathalia<s n="np"/></r></p></e>
     <e><p><l>Nathalie<s n="np"/></l><r>Nathalie<s n="np"/></r></p></e>
+    <e><p><l>Nation<s n="np"/></l><r>Nation<s n="np"/></r></p></e>
     <e><p><l>National<s n="np"/></l><r>National<s n="np"/></r></p></e>
     <e><p><l>Nationaltheatret<s n="np"/></l><r>Nationaltheatret<s n="np"/></r></p></e>
     <e><p><l>Nations<s n="np"/></l><r>Nations<s n="np"/></r></p></e>
@@ -54080,6 +54110,7 @@
     <e><p><l>Ízü<s n="np"/></l><r>Ízü<s n="np"/></r></p></e>
     <e><p><l>Òdáđahraun<s n="np"/></l><r>Òdáđahraun<s n="np"/></r></p></e>
     <e><p><l>Ódáðahraun<s n="np"/></l><r>Ódáðahraun<s n="np"/></r></p></e>
+    <e><p><l>Öhrling<s n="np"/></l><r>Öhrling<s n="np"/></r></p></e>
     <e><p><l>Öckerön<s n="np"/></l><r>Öckerön<s n="np"/></r></p></e>
     <e><p><l>Ödeshög<s n="np"/></l><r>Ödeshög<s n="np"/></r></p></e>
     <e><p><l>Öland<s n="np"/></l><r>Öland<s n="np"/></r></p></e>
