@@ -933,6 +933,7 @@
     <e><p><l>hupmangiella<s n="n"/></l><r>soptsestimmiegïele<s n="n"/></r></p></e>
     <e r="LR"><p><l>amasgiella<s n="n"/></l><r>ammesgïele<s n="n"/></r></p></e>
     <e><p><l>miššoneara<s n="n"/></l><r>misjovnæære<s n="n"/></r></p></e>
+    <e><p><l>militeara<s n="n"/></l><r>militæære<s n="n"/></r></p></e>
     <e r="RL"><p><l>miššoneara<s n="n"/></l><r>misjoneere<s n="n"/></r></p></e>
 
     <e><p><l>gaskan<s n="adv"/><s n="px2pl"/></l><r>gaskemsh<s n="post"/></r></p></e>
@@ -1781,7 +1782,7 @@
     <e><p><l>dearvvasvuohta<s n="n"/><s n="cmp_sggen"/></l><r>healsoe<s n="n"/><s n="cmp_sgnom"/></r></p></e>
     <e><p><l>dearvvasvuohta<s n="n"/></l><r>healsoe<s n="n"/></r></p></e>
     <e><p><l>dearvvašvuohta<s n="n"/></l><r>starne<s n="n"/></r></p></e>
-    <e><p><l>deatnu<s n="n"/></l><r>jeanoe<s n="n"/></r></p></e>
+    <e r="LR"><p><l>deatnu<s n="n"/></l><r>jeanoe<s n="n"/></r></p></e>
     <e><p><l>definišuvdna<s n="n"/></l><r>definisjovne<s n="n"/></r></p></e>
     <e><p><l>definišuvdna<s n="n"/></l><r>tjïertestimmie<s n="n"/></r></p></e>
     <e><p><l>delegašuvdna<s n="n"/></l><r>delegasjovne<s n="n"/></r></p></e>
@@ -1906,6 +1907,7 @@
     <e><p><l>dohppa<s n="n"/></l><r>dahpe<s n="n"/></r></p></e>
     <e><p><l>dokumeanta<s n="n"/></l><r>tjaatsege<s n="n"/></r></p></e>
     <e><p><l>dokumentašuvdna<s n="n"/></l><r>vihtiestimmie<s n="n"/></r></p></e>
+    <e><p><l>dokumentašuvdna<s n="n"/></l><r>dokumentasjovne<s n="n"/></r></p></e>
     <e><p><l>dolgi<s n="n"/></l><r>badtse<s n="n"/></r></p></e>
     <e><p><l>dolin<s n="adv"/></l><r>dejbeeli<s n="adv"/></r></p></e>
     <e r="RL"><p><l>dolla<s n="n"/></l><r>dalle<s n="n"/></r></p></e>
@@ -5634,7 +5636,10 @@
     <e><p><l>dábálaš<s n="adj"/></l><r>sïejhme<s n="adj"/></r></p></e>
     <e><p><l>dáiddolaš<s n="adj"/></l><r>maehteles<s n="adj"/></r></p></e>
     <e><p><l>dákkáraš<s n="adj"/></l><r>dagkeres<s n="adj"/></r></p></e>
-    <e><p><l>dálon<s n="n"/></l><r>spidtjeburrie<s n="n"/></r></p></e>
+    <e><p><l>instrukšuvdna<s n="n"/></l><r>instruksjovne<s n="n"/></r></p></e>
+    <e><p><l>mihttolávva<s n="n"/></l><r>mïehtestahke<s n="n"/></r></p></e>
+    <e><p><l>dálon<s n="n"/></l><r>heajmeneburrie<s n="n"/></r></p></e>
+    <e r="LR"><p><l>dálon<s n="n"/></l><r>spidtjeburrie<s n="n"/></r></p></e>
     <e><p><l>dálá<s n="adj"/></l><r>daaletje<s n="adj"/></r></p></e>
     <e><p><l>dárbbašlaš<s n="adj"/></l><r>daerpies<s n="adj"/></r></p></e>
     <e><p><l>dárbbašlaš<s n="adj"/><s n="ess"/></l><r>daerpies<s n="adj"/><s n="sg"/><s n="nom"/></r></p></e>
@@ -5996,8 +6001,10 @@
     <e><p><l>ovddeš<s n="adj"/></l><r>åvtetje<s n="adj"/></r></p></e>
     <e><p><l>ovddit<s n="adj"/></l><r>övte<s n="adj"/><s n="der_comp"/><s n="adj"/></r></p></e> <!-- övtebe -->
     <e><p><l>ovddit<s n="adj"/></l><r>evte<s n="adj"/><s n="der_comp"/><s n="adj"/></r></p></e> <!-- övtebe -->
-    <e><p><l>ovddet<s n="adj"/></l><r>övte<s n="adj"/><s n="der_comp"/><s n="adj"/></r></p></e> <!-- övtebe -->
-    <e><p><l>ovddet<s n="adj"/></l><r>evte<s n="adj"/><s n="der_comp"/><s n="adj"/></r></p></e> <!-- övtebe -->
+    <e><p><l>ovddet<s n="adj"/></l><r>uvte<s n="adj"/><s n="der_comp"/><s n="adj"/></r></p></e> <!-- uvtebe -->
+    <e><p><l>ovddit<s n="adj"/><s n="der_superl"/><s n="adj"/></l><r>övte<s n="adj"/><s n="der_superl"/><s n="adj"/></r></p></e> <!-- övtemes -->
+    <e><p><l>ovddit<s n="adj"/><s n="der_superl"/><s n="adj"/></l><r>evte<s n="adj"/><s n="der_superl"/><s n="adj"/></r></p></e> <!-- evtemes -->
+    <e><p><l>ovddet<s n="adj"/><s n="der_superl"/><s n="adj"/></l><r>uvte<s n="adj"/><s n="der_superl"/><s n="adj"/></r></p></e> <!-- uvtemes -->
     <e><p><l>ovddolaš<s n="adj"/></l><r>rovnegs<s n="adj"/></r></p></e>
     <e><p><l>ovttadássásaš<s n="adj"/></l><r>seammavyörtegs<s n="adj"/></r></p></e>
     <e><p><l>ovttagielat<s n="adj"/></l><r>aktengïeleh<s n="adj"/></r></p></e>
@@ -6742,6 +6749,9 @@
     <e><p><l>rabas<s n="adv"/></l><r>gaahpode<s n="adv"/></r></p></e>
     <e><p><l>riikkaidgaskasaččat<s n="adv"/></l><r>gaskenasjovnaale<b/>daltesisnie<s n="adv"/></r></p></e>
     <e><p><l>ruoktot<s n="adv"/></l><r>gåetide<s n="adv"/></r></p></e>
+    <e r="RL"><p><l>maŋŋel<s n="adv"/></l><r>minngielistie<s n="adv"/></r></p></e>
+    <e><p><l>maŋŋelaš<s n="adv"/></l><r>minngielistie<s n="adv"/></r></p></e>
+    <e><p><l>ruovttoluotta<s n="adv"/></l><r>bååstide<s n="adv"/></r></p></e>
     <e><p><l>ruovttoluotta<s n="adv"/></l><r>bååstede<s n="adv"/></r></p></e>
     <e><p><l>guvlui<s n="post"/></l><r>haerie<s n="n"/><s n="sg"/><s n="ill"/></r></p></e>
     <e><p><l>sadjái<s n="post"/></l><r>sijjie<s n="n"/><s n="sg"/><s n="ela"/></r></p></e>
@@ -9107,6 +9117,7 @@
     <e><p><l>Lasarus<s n="np"/></l><r>Latsaros<s n="np"/></r></p></e>
     <e><p><l>Lakoff<s n="np"/></l><r>Lakoff<s n="np"/></r></p></e>
     <e><p><l>Kornelius<s n="np"/></l><r>Kornelios<s n="np"/></r></p></e>
+    <e><p><l>Pïehtere<s n="np"/></l><r>Pïehtere<s n="np"/></r></p></e>
     <e><p><l>Peter<s n="np"/></l><r>Pïehtere<s n="np"/></r></p></e>
     <e><p><l>Beaiveálgu-julggaštus<s n="np"/></l><r>Biejjienaalkoe-bæjhkoehtimmie<s n="np"/></r></p></e>
     <e><p><l>Betlehem<s n="np"/></l><r>Bet-lehem<s n="np"/></r></p></e>
